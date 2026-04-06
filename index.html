@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Worqura | Modern Co-Working Spaces</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ivory: '#FAFAF8',
+              ink: '#1A1A1A',
+              gold: '#B8860B',
+              goldDark: '#986D08'
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Source Sans 3', 'sans-serif'],
+              mono: ['Space Mono', 'monospace']
+            },
+            boxShadow: {
+              card: '0 10px 30px rgba(26, 26, 26, 0.06)'
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="bg-ivory text-ink antialiased">
+    <header id="site-header" class="absolute inset-x-0 top-0 z-50 transition-all duration-200">
+      <nav class="nav-wrap mx-auto flex max-w-7xl items-center justify-between px-6 py-5 md:px-10" aria-label="Main navigation">
+        <a href="#home" class="brand transition-colors duration-200">
+          <span class="brand-mark">W</span>
+          <span>worq<span class="text-[#17bf7d]">ura</span></span>
+        </a>
+        <button id="menu-btn" class="menu-btn rounded border border-current px-3 py-2 text-sm md:hidden" aria-label="Toggle menu" aria-expanded="false">
+          Menu
+        </button>
+        <div id="desktop-nav" class="hidden items-center gap-6 md:flex">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="about.html">About Us</a>
+          <a class="nav-link" href="#spaces">CoWorking Options</a>
+          <a class="nav-link" href="#amenities">Amenities</a>
+          <a class="nav-link" href="#plans">Pricing</a>
+          <a class="nav-link" href="#gallery">Gallery</a>
+          <a class="nav-link" href="#services">Features</a>
+          <a class="nav-link" href="#location">Location</a>
+          <a class="nav-link" href="#contact">Contact Us</a>
+          <a class="nav-cta" href="#contact">Book Visit</a>
+        </div>
+      </nav>
+      <div id="mobile-nav" class="hidden border-t border-black/10 bg-white px-6 py-4 text-ink shadow-sm md:hidden">
+        <div class="flex flex-col gap-4 text-sm">
+          <a class="mobile-link" href="#home">Home</a>
+          <a class="mobile-link" href="about.html">About Us</a>
+          <a class="mobile-link" href="#spaces">CoWorking Options</a>
+          <a class="mobile-link" href="#amenities">Amenities</a>
+          <a class="mobile-link" href="#plans">Pricing</a>
+          <a class="mobile-link" href="#gallery">Gallery</a>
+          <a class="mobile-link" href="#services">Features</a>
+          <a class="mobile-link" href="#location">Location</a>
+          <a class="mobile-link" href="#contact">Contact Us</a>
+          <a class="nav-cta w-fit" href="#contact">Book Visit</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 text-white md:px-10">
+        <div id="hero-carousel" class="hero-media carousel-root">
+          <div class="media-slide is-active" data-direction="left">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1920&q=80">
+              <source src="https://player.vimeo.com/external/434045526.sd.mp4?s=f2667be998f5f8b844f2d67996b622818f93b847&profile_id=164&oauth2_token_id=57447761" type="video/mp4" />
+            </video>
+          </div>
+          <div class="media-slide" data-direction="right">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1920&q=80">
+              <source src="https://player.vimeo.com/external/343766809.sd.mp4?s=3af3a0f89f474274164a491091696e4d3ef1d640&profile_id=164&oauth2_token_id=57447761" type="video/mp4" />
+            </video>
+          </div>
+          <div class="media-slide" data-direction="left">
+            <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1920&q=80">
+              <source src="https://player.vimeo.com/external/451023129.sd.mp4?s=ebbe42e2b36f133f0d4f10ee113ff2f2c7b49336&profile_id=164&oauth2_token_id=57447761" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow carousel-prev" type="button" data-carousel="hero-carousel" aria-label="Previous hero slide">&lt;</button>
+          <button class="carousel-arrow carousel-next" type="button" data-carousel="hero-carousel" aria-label="Next hero slide">&gt;</button>
+        </div>
+
+        <div class="relative z-10 mx-auto max-w-5xl text-center">
+          <p class="section-label mx-auto w-fit border-white/40 text-white">Editorial Workspace Collective</p>
+          <h1 id="hero-title" class="hero-copy mt-8 font-serif text-5xl leading-tight md:text-7xl">Modern Co-Working Spaces Crafted for Focused Teams</h1>
+          <p id="hero-subtitle" class="hero-copy mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-200 md:text-xl">Refined design, private cabins, and flexible desks in a warm, premium environment where ideas move with clarity and confidence.</p>
+          <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a href="#plans" class="btn-primary">View Plans</a>
+            <a href="#about" class="btn-secondary">Explore Space</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="py-32">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+          <p class="section-label">Our Services</p>
+          <h2 class="mt-6 max-w-3xl font-serif text-4xl leading-tight md:text-5xl">Smart and flexible workspace solutions tailored for modern businesses.</h2>
+          <div class="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+            <article class="editorial-card">
+              <div class="editorial-card-icon">🏢</div>
+              <h3 class="font-serif text-2xl">Coworking Space</h3>
+              <p class="mt-3 text-base text-black/70">A productive environment designed for focus, collaboration, and growth.</p>
+              <a href="#plans" class="mt-5 inline-block text-sm font-semibold text-gold hover:text-goldDark">Learn more →</a>
+            </article>
+            <article class="editorial-card">
+              <div class="editorial-card-icon">🔒</div>
+              <h3 class="font-serif text-2xl">Private Cabins</h3>
+              <p class="mt-3 text-base text-black/70">Fully furnished private office spaces for teams and professionals.</p>
+              <a href="#plans" class="mt-5 inline-block text-sm font-semibold text-gold hover:text-goldDark">Learn more →</a>
+            </article>
+            <article class="editorial-card">
+              <div class="editorial-card-icon">📊</div>
+              <h3 class="font-serif text-2xl">Meeting Rooms</h3>
+              <p class="mt-3 text-base text-black/70">Professional meeting spaces for clients, teams, and presentations.</p>
+              <a href="#plans" class="mt-5 inline-block text-sm font-semibold text-gold hover:text-goldDark">Learn more →</a>
+            </article>
+            <article class="editorial-card">
+              <div class="editorial-card-icon">🌐</div>
+              <h3 class="font-serif text-2xl">Virtual Office</h3>
+              <p class="mt-3 text-base text-black/70">Professional business address solutions to build credibility and presence.</p>
+              <a href="#plans" class="mt-5 inline-block text-sm font-semibold text-gold hover:text-goldDark">Learn more →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="bg-[#2f1f57] py-28 text-white">
+        <div class="mx-auto max-w-5xl px-6 text-center md:px-10">
+          <p class="section-label mx-auto w-fit border-white/30 text-white">About Us</p>
+          <h2 class="mt-8 font-serif text-4xl md:text-5xl">Flexible Spaces. Professional Presence. Smarter Growth.</h2>
+          <p class="mt-6 text-lg leading-relaxed text-white/85">Worqura offers modern and flexible coworking spaces and virtual office solutions for startups, freelancers, and growing businesses. With affordable workspace options, professional business addresses, and a productivity-driven environment, we help businesses build a strong presence and grow with confidence.</p>
+          <div class="mt-12 grid gap-8 md:grid-cols-2">
+            <div class="about-inline-card">
+              <h3 class="font-serif text-2xl">Our Mission</h3>
+              <p class="mt-3 text-base text-white/80">To provide flexible, affordable, and professional coworking and virtual office solutions that help businesses work smarter, build credibility, and grow confidently.</p>
+            </div>
+            <div class="about-inline-card">
+              <h3 class="font-serif text-2xl">Our Vision</h3>
+              <p class="mt-3 text-base text-white/80">To become a trusted workspace partner for modern businesses by offering smart, scalable, and professional workspace solutions.</p>
+            </div>
+          </div>
+          <a href="about.html" class="mt-10 inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-white/10 hover:border-white/70">Learn More About Us →</a>
+        </div>
+      </section>
+
+      <section id="amenities" class="py-32">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+          <p class="section-label">Amenities</p>
+          <h2 class="mt-6 font-serif text-4xl md:text-5xl">Everything required for a seamless workday.</h2>
+          <div class="mt-14 grid gap-8 lg:grid-cols-[1fr_1.3fr_1fr]">
+            <div class="space-y-6">
+              <div class="amenity-item">High-speed Internet</div>
+              <div class="amenity-item">Power Backup</div>
+              <div class="amenity-item">Conference Rooms</div>
+            </div>
+            <div class="overflow-hidden rounded-full border border-black/10 bg-white p-4 shadow-card">
+              <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=80" alt="Interior of coworking hub" class="h-80 w-full rounded-full object-cover" />
+            </div>
+            <div class="space-y-6">
+              <div class="amenity-item">Reception and Support</div>
+              <div class="amenity-item">Tea and Coffee Bar</div>
+              <div class="amenity-item">Secure Access</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="plans" class="py-32">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+          <p class="section-label">Pricing</p>
+          <h2 class="mt-6 max-w-4xl font-serif text-4xl md:text-5xl">Bold plans designed for every stage of your work journey.</h2>
+          <div class="pricing-switch mt-10">
+            <button type="button" class="active">Monthly</button>
+            <button type="button">Yearly</button>
+          </div>
+          <div class="mt-14 grid gap-8 md:grid-cols-2 xl:grid-cols-4">
+            <article class="pricing-modern-card">
+              <div class="pricing-modern-head">
+                <p class="pricing-modern-name">Day Pass</p>
+                <p class="pricing-modern-value">Rs 399/-</p>
+                <p class="pricing-modern-unit">Per seat per day</p>
+              </div>
+              <ul class="pricing-modern-list">
+                <li>Fast internet and tea-coffee</li>
+                <li>Open desk and support team</li>
+                <li>Walk-in with zero setup delay</li>
+              </ul>
+              <a href="#contact" class="pricing-modern-btn">Book Now</a>
+            </article>
+            <article class="pricing-modern-card">
+              <div class="pricing-modern-head">
+                <p class="pricing-modern-name">Monthly</p>
+                <p class="pricing-modern-value">Rs 7500/-</p>
+                <p class="pricing-modern-unit">Per seat per month</p>
+              </div>
+              <ul class="pricing-modern-list">
+                <li>Reserved seats with lockable options</li>
+                <li>Printing, business address, support</li>
+                <li>Meeting credits and premium access</li>
+              </ul>
+              <a href="#contact" class="pricing-modern-btn">Book Now</a>
+            </article>
+            <article class="pricing-modern-card">
+              <div class="pricing-modern-head">
+                <p class="pricing-modern-name">Cabin</p>
+                <p class="pricing-modern-value">Rs 26000/-</p>
+                <p class="pricing-modern-unit">Per seat per month</p>
+              </div>
+              <ul class="pricing-modern-list">
+                <li>Everything in monthly pack</li>
+                <li>Customized and reserved area</li>
+                <li>Team branding and privacy</li>
+              </ul>
+              <a href="#contact" class="pricing-modern-btn">Book Now</a>
+            </article>
+            <article class="pricing-modern-card">
+              <div class="pricing-modern-head">
+                <p class="pricing-modern-name">Built To Suit</p>
+                <p class="pricing-modern-value">Custom</p>
+                <p class="pricing-modern-unit">Corporate office setup</p>
+              </div>
+              <ul class="pricing-modern-list">
+                <li>Everything in monthly pack</li>
+                <li>Custom cabin mix and floor branding</li>
+                <li>Dedicated manager and SLA support</li>
+              </ul>
+              <a href="#contact" class="pricing-modern-btn is-featured">Call Team</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="spaces" class="py-32">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+          <p class="section-label">Spaces Available</p>
+          <h2 class="mt-6 font-serif text-4xl md:text-5xl">Choose from curated private and open work zones.</h2>
+
+          <div class="mt-14 grid gap-6 lg:grid-cols-4">
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Open desk bay" />
+              <div class="space-request-content">
+                <h3>Desk Bay 01</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Coworking</p>
+                  <p><span>Size</span>6 Workstations</p>
+                  <p><span>Config</span>Workstation</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Desk Bay 01" data-image="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Meeting cabin" />
+              <div class="space-request-content">
+                <h3>Cabin Studio</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Coworking</p>
+                  <p><span>Size</span>12 Workstations</p>
+                  <p><span>Config</span>Workstation + Cabin</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Cabin Studio" data-image="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=900&q=80" alt="Open office garden" />
+              <div class="space-request-content">
+                <h3>Team Hub</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Coworking</p>
+                  <p><span>Size</span>10 to 12 Seats</p>
+                  <p><span>Config</span>Open Workstation</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Team Hub" data-image="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=900&q=80" alt="Private office" />
+              <div class="space-request-content">
+                <h3>Board Room A</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Meeting Suite</p>
+                  <p><span>Size</span>12 Seats</p>
+                  <p><span>Config</span>AV Enabled</p>
+                  <p><span>Move-in</span>Book Today</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Board Room A" data-image="https://images.unsplash.com/photo-1517502884422-41eaead166d4?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="mt-6 grid gap-6 lg:grid-cols-4">
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80" alt="Collaborative desk zone" />
+              <div class="space-request-content">
+                <h3>Collaborative Bay</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Team Bay</p>
+                  <p><span>Size</span>6 Seats</p>
+                  <p><span>Config</span>Cluster Desk</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Collaborative Bay" data-image="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80" alt="Window corner office" />
+              <div class="space-request-content">
+                <h3>Corner Office</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Private Cabin</p>
+                  <p><span>Size</span>3 Seats</p>
+                  <p><span>Config</span>Window View</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Corner Office" data-image="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Premium hall" />
+              <div class="space-request-content">
+                <h3>Hall Segment C</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Coworking Hall</p>
+                  <p><span>Size</span>14 Seats</p>
+                  <p><span>Config</span>Premium Layout</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Hall Segment C" data-image="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=900&q=80" alt="Private cabin row" />
+              <div class="space-request-content">
+                <h3>Cabin Row</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Private Cabins</p>
+                  <p><span>Size</span>5 Units</p>
+                  <p><span>Config</span>Secure Access</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Cabin Row" data-image="https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="mt-6 grid gap-6 md:grid-cols-2 lg:mx-auto lg:max-w-4xl">
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=900&q=80" alt="Executive suite" />
+              <div class="space-request-content">
+                <h3>Executive Suite</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Private Suite</p>
+                  <p><span>Size</span>16 Seats</p>
+                  <p><span>Config</span>Manager Cabin + Desks</p>
+                  <p><span>Move-in</span>Ready in 24 Hours</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Executive Suite" data-image="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+            <article class="space-request-card">
+              <img src="https://images.unsplash.com/photo-1517504734587-2890819debab?auto=format&fit=crop&w=900&q=80" alt="Creative studio" />
+              <div class="space-request-content">
+                <h3>Creative Studio</h3>
+                <div class="space-meta-grid">
+                  <p><span>Type</span>Studio Floor</p>
+                  <p><span>Size</span>8 Seats</p>
+                  <p><span>Config</span>Flexible Layout</p>
+                  <p><span>Move-in</span>Immediate Start</p>
+                </div>
+                <button class="space-request-btn open-space-modal" data-space="Creative Studio" data-image="https://images.unsplash.com/photo-1517504734587-2890819debab?auto=format&fit=crop&w=1200&q=80">Price on Request</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="py-32">
+        <div class="mx-auto max-w-6xl px-6 md:px-10">
+          <p class="section-label">Gallery</p>
+          <h2 class="mt-6 text-center font-serif text-4xl md:text-5xl">A view into the Worqura experience.</h2>
+          <div id="gallery-carousel" class="gallery-carousel mt-14 carousel-root">
+            <div class="media-slide is-active" data-direction="left">
+              <img src="https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?auto=format&fit=crop&w=1800&q=80" alt="Corner lounge with skyline" />
+            </div>
+            <div class="media-slide" data-direction="right">
+              <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1800&q=80" alt="Open desk floor" />
+            </div>
+            <div class="media-slide" data-direction="left">
+              <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1800&q=80" alt="Collaborative green zone" />
+            </div>
+            <div class="carousel-controls is-gallery">
+              <button class="carousel-arrow carousel-prev" type="button" data-carousel="gallery-carousel" aria-label="Previous gallery slide">&lt;</button>
+              <button class="carousel-arrow carousel-next" type="button" data-carousel="gallery-carousel" aria-label="Next gallery slide">&gt;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="location" class="py-32">
+        <div class="mx-auto max-w-7xl px-6 md:px-10">
+          <p class="section-label">Location</p>
+          <h2 class="mt-6 text-center font-serif text-4xl md:text-5xl">You will work here</h2>
+          <div class="mt-10 overflow-hidden border border-black/10 bg-white shadow-card">
+            <iframe title="Worqura map" class="h-[340px] w-full" src="https://maps.google.com/maps?q=AB+Tower+E-44+Sector+63+Noida&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+          <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="info-tile"><p>Call Us</p><a href="tel:+919217976930">+91 92179 76930</a></div>
+            <div class="info-tile"><p>Email</p><a href="mailto:info@worqura.com">info@worqura.com</a></div>
+            <div class="info-tile"><p>Address</p><span>AB Tower, E-44, Sector-63, Noida, UP 201309</span></div>
+            <div class="info-tile"><p>Hours</p><span>Mon-Sat, 09:00 AM - 08:00 PM</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="pb-32 pt-10">
+        <div class="mx-auto grid max-w-7xl gap-0 overflow-hidden border border-black/10 bg-white shadow-card md:grid-cols-2">
+          <div>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80" alt="Building exterior" class="h-full w-full object-cover" />
+          </div>
+          <div class="p-8 md:p-12">
+            <p class="section-label">Let's Connect</p>
+            <h2 class="mt-6 font-serif text-4xl">Book a Site Visit</h2>
+            <form class="mt-8 space-y-5">
+              <label class="form-field">Name <input type="text" name="name" required /></label>
+              <label class="form-field">Email <input type="email" name="email" required /></label>
+              <label class="form-field">Phone <input type="tel" name="phone" required /></label>
+              <label class="form-field">Message <textarea name="message" rows="4"></textarea></label>
+              <button type="submit" class="btn-primary">Send Now</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-top">
+        <p>Start working today!</p>
+      </div>
+      <div class="site-footer-body">
+        <div class="site-footer-col">
+          <img src="assets/images/worqura-logo.png" alt="Worqura logo" class="footer-logo" />
+          <p class="footer-copy">A premium coworking platform designed for modern teams, independent builders, and fast-moving businesses.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">Fb</a>
+            <a href="#" aria-label="YouTube">Yt</a>
+            <a href="#" aria-label="Instagram">Ig</a>
+            <a href="#" aria-label="LinkedIn">In</a>
+          </div>
+          <form class="footer-subscribe">
+            <input type="email" placeholder="Subscribe to newsletter" />
+            <button type="submit">Go</button>
+          </form>
+          <p class="footer-copy-sm">Copyright 2026 Worqura. All rights reserved.</p>
+        </div>
+        <div class="site-footer-col">
+          <h3>About</h3>
+          <p class="footer-copy">Worqura builds flexible work environments where design, comfort, and performance move together every day.</p>
+          <p class="footer-point">📍 AB Tower, E-44, Sector-63, Noida, Uttar Pradesh, India - 201309</p>
+          <p class="footer-point">📞 +91 92179 76930</p>
+          <p class="footer-point">📧 info@worqura.com</p>
+        </div>
+        <div class="site-footer-col">
+          <h3>Links</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#amenities">Features</a></li>
+            <li><a href="#plans">Pricing</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#spaces">Workspace Options</a></li>
+            <li><a href="#contact">Contact Team</a></li>
+          </ul>
+          <h3 class="mt-6">Legal</h3>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="privacy.html#terms">Terms & Conditions</a></li>
+            <li><a href="privacy.html#refund">Refund Policy</a></li>
+            <li><a href="privacy.html#disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <div id="space-modal" class="modal-overlay hidden" aria-hidden="true">
+      <div class="modal-shell" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button id="modal-close" class="modal-close" aria-label="Close popup">x</button>
+        <div class="modal-image-pane">
+          <img id="modal-space-image" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Selected workspace" />
+        </div>
+        <div class="modal-form-pane">
+          <p class="modal-eyebrow">Start working today</p>
+          <h3 id="modal-title" class="font-serif text-3xl">Enquire for Space</h3>
+          <form id="space-enquiry-form" class="mt-7 space-y-4">
+            <input id="modal-space-input" type="hidden" name="space" value="" />
+            <label class="modal-field">Name*
+              <input type="text" name="name" required />
+            </label>
+            <label class="modal-field">Mobile*
+              <input type="tel" name="mobile" required />
+            </label>
+            <label class="modal-field">Email*
+              <input type="email" name="email" required />
+            </label>
+            <button type="submit" class="modal-submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/modal.js"></script>
+  </body>
+</html>
